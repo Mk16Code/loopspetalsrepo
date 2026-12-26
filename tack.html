@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tack | {{businessName}}</title>
+  <meta name="description" content="Bekräftelse på att meddelandet har kommit fram.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html">Sortiment</a></li>
+        <li><a href="bestallning.html">Förfrågan</a></li>
+        <li><a href="om.html">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <section class="section thanks-page" aria-labelledby="tack-rubrik">
+      <h1 class="page-title" id="tack-rubrik">Tack, ditt meddelande har kommit fram</h1>
+      <p class="page-intro">{{businessName}} har tagit emot ditt meddelande om att du ångrar köpet.</p>
+      <h2>Det här händer nu</h2>
+      <ol class="next-steps">
+        <li>Inom två arbetsdagar får du en bekräftelse, med e-post eller vanlig post som du valde. Där står vilken vara det gäller och vilket datum meddelandet kom. Ett brev tar längre tid på vägen.</li>
+        <li>Skicka tillbaka varan inom 14 dagar från den dag du skickade meddelandet. Returadressen står i bekräftelsen.</li>
+        <li>Du får pengarna tillbaka så som det står under <a href="angerratt.html">Ångerrätt</a>.</li>
+      </ol>
+      <h2>Har du inte fått någon bekräftelse?</h2>
+      <p>Titta i skräpposten. Finns det ingen bekräftelse där efter två arbetsdagar kan du skriva till <a href="mailto:{{email}}">{{email}}</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

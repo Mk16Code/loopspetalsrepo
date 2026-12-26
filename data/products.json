@@ -1,0 +1,357 @@
+[
+  {
+    "slug": "axelvaska-lila",
+    "name": "Lila axelväska",
+    "category": "vaskor",
+    "price_sek": 950,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "lila"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Rund axelväska med lock, virkad i lila. Remmen sitter i två guldfärgade ringar och på locket finns en liten guldfärgad skylt.",
+    "care": "",
+    "photos": [
+      {
+        "file": "axelvaska-lila-1.webp",
+        "alt": "Rund lila virkad väska med lock, guldfärgade ringar och en skylt med texten handmade"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "vaska-med-bambuhandtag",
+    "name": "Väska med bambuhandtag",
+    "category": "vaskor",
+    "price_sek": 950,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "naturbeige"
+    ],
+    "sizes": [],
+    "materials": "Garn, handtag av bambu och pärlor",
+    "dimensions": "",
+    "description": "Handvirkad väska med runda handtag av naturlig bambu och pärlor som detalj. Den görs långsamt, en maska i taget.",
+    "care": "",
+    "photos": [
+      {
+        "file": "vaska-med-bambuhandtag-1.webp",
+        "alt": "Beige virkad väska med runda bambuhandtag, en kedja av stora pärlor och en lång tofs"
+      },
+      {
+        "file": "vaska-med-bambuhandtag-2.webp",
+        "alt": "Väskan med bambuhandtag snett från sidan, med tätt virkade maskor"
+      }
+    ],
+    "instagram_url": "https://www.instagram.com/loopspetals/reel/DgAKLLhgxKq/",
+    "featured": true,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "randig-vaska-med-rosett",
+    "name": "Randig väska med rosett",
+    "category": "vaskor",
+    "price_sek": 750,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "cerise, lila, beige och marinblå"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Virkad väska med ränder i cerise, lila, beige och marinblått. Framtill sitter en guldfärgad rosett.",
+    "care": "",
+    "photos": [
+      {
+        "file": "randig-vaska-med-rosett-1.webp",
+        "alt": "Virkad väska med lodräta ränder i cerise, lila, beige och marinblått och en guldfärgad rosett"
+      }
+    ],
+    "instagram_url": "",
+    "featured": true,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "mossa-med-tofs",
+    "name": "Mössa med tofs",
+    "category": "klader",
+    "price_sek": 375,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "beige och brun"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Virkad mössa i beige och brunt med vikt kant och en stor tofs på toppen.",
+    "care": "",
+    "photos": [
+      {
+        "file": "mossa-med-tofs-1.webp",
+        "alt": "Virkad mössa i beige och bruna toner med vikt kant och stor tofs, upphållen mot himlen"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "nyckelring-solros",
+    "name": "Nyckelring, solros",
+    "category": "nyckelringar",
+    "price_sek": 180,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "gul med brun mitt"
+    ],
+    "sizes": [],
+    "materials": "Garn och nyckelring av metall",
+    "dimensions": "",
+    "description": "En liten virkad solros att hänga på nycklarna, väskan eller ryggsäcken. Den görs i begränsat antal.",
+    "care": "",
+    "photos": [
+      {
+        "file": "nyckelring-solros-1.webp",
+        "alt": "Virkad solros med gula kronblad, brun mitt och gröna blad på en nyckelring av metall"
+      }
+    ],
+    "instagram_url": "https://www.instagram.com/loopspetals/reel/DgP_p2zArRX/",
+    "featured": true,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "svart-mossa-med-roda-ogon",
+    "name": "Svart mössa med röda ögon",
+    "category": "klader",
+    "price_sek": 450,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "svart med röda ögon"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Handvirkad mössa med stora ögon i rött mot svart. Den virkas en i taget. Vill du ha en annan färg eller storlek kan du skriva det i beställningen.",
+    "care": "",
+    "photos": [
+      {
+        "file": "svart-mossa-med-roda-ogon-1.webp",
+        "alt": "Svart virkad mössa med vikt kant och två röda och vita ögon, upphållen i en hand"
+      }
+    ],
+    "instagram_url": "https://www.instagram.com/loopspetals/reel/Dg2bdn7gdwC/",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "hange-med-blomma",
+    "name": "Hänge med blomma",
+    "category": "nyckelringar",
+    "price_sek": 150,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "svart med ljusblå blomma"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Fyrkantigt virkat hänge med en ljusblå blomma mot svart och en ögla att hänga det i.",
+    "care": "",
+    "photos": [
+      {
+        "file": "hange-med-blomma-1.webp",
+        "alt": "Fyrkantigt svart virkat hänge med ljusblå blomma, ljusblå kant och ögla"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "grov-vaska-med-korsbar",
+    "name": "Grov väska med körsbär",
+    "category": "vaskor",
+    "price_sek": 1100,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "mörkbrun med rosa körsbär"
+    ],
+    "sizes": [],
+    "materials": "Tjockt garn, virkat hänge med körsbär",
+    "dimensions": "",
+    "description": "Rymlig mörkbrun väska i grova maskor, med ett litet hänge av virkade körsbär. Gjord för att användas varje dag.",
+    "care": "",
+    "photos": [
+      {
+        "file": "grov-vaska-med-korsbar-1.webp",
+        "alt": "Mörkbrun virkad väska i grova maskor med långa svarta handtag och ett hänge med två rosa körsbär"
+      }
+    ],
+    "instagram_url": "https://www.instagram.com/loopspetals/reel/DfcEfoFAkai/",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "hange-rod-ros",
+    "name": "Hänge, röd ros",
+    "category": "blommor",
+    "price_sek": 150,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "röd med gröna blad"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "En virkad röd ros med två gröna blad och en ögla att hänga den i.",
+    "care": "",
+    "photos": [
+      {
+        "file": "hange-rod-ros-1.webp",
+        "alt": "Virkad röd ros med två gröna blad och ögla, i en öppen hand"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "rod-rosett",
+    "name": "Röd rosett",
+    "category": "klader",
+    "price_sek": 120,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "röd"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "En virkad rosett i rött garn med lite glitter.",
+    "care": "",
+    "photos": [
+      {
+        "file": "rod-rosett-1.webp",
+        "alt": "Virkad röd rosett med glitter i garnet på ett mörkt träbord"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "runda-underlagg",
+    "name": "Runda underlägg, 2 st",
+    "category": "hemmet",
+    "price_sek": 120,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "beige med svart kant"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Två runda virkade underlägg i beige med svart kant.",
+    "care": "",
+    "photos": [
+      {
+        "file": "runda-underlagg-1.webp",
+        "alt": "Två runda virkade underlägg i beige med bred svart kant"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "rund-nyckelring-lila",
+    "name": "Rund nyckelring i lila",
+    "category": "nyckelringar",
+    "price_sek": 135,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "lila och mörkblå"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Rund virkad nyckelring i lila och mörkblått med en ring av metall.",
+    "care": "",
+    "photos": [
+      {
+        "file": "rund-nyckelring-lila-1.webp",
+        "alt": "Rund virkad nyckelring i lila och mörkblått med metallring"
+      }
+    ],
+    "instagram_url": "",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  },
+  {
+    "slug": "vast-med-sicksackmonster",
+    "name": "Väst med sicksackmönster",
+    "category": "klader",
+    "price_sek": 1450,
+    "price_note": "",
+    "status": "made_to_order",
+    "lead_time_weeks": null,
+    "colours": [
+      "vinröd, gräddvit, olivgrön och brun"
+    ],
+    "sizes": [],
+    "materials": "",
+    "dimensions": "",
+    "description": "Virkad väst med ränder i sicksack i vinrött, gräddvitt, olivgrönt och brunt. Det är den mest avancerade varan i sortimentet. Skriv vilken storlek du behöver när du beställer.",
+    "care": "",
+    "photos": [
+      {
+        "file": "vast-med-sicksackmonster-1.webp",
+        "alt": "Virkad omlottväst med ränder i flera färger, buren över en brun klänning"
+      }
+    ],
+    "instagram_url": "https://www.instagram.com/loopspetals/reel/DfpneZyA8Rn/",
+    "featured": false,
+    "made_to_spec": false,
+    "is_toy": false
+  }
+]

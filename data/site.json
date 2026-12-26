@@ -1,0 +1,22 @@
+{
+  "businessName": "Loops & Petals",
+  "trader": "Moiz Kapadia",
+  "legalForm": "Enskild firma",
+  "email": "loopsandpetalsshop@gmail.com",
+  "address": "Göteborg",
+  "city": "Göteborg",
+  "orgNumber": null,
+  "vatRegistered": false,
+  "fSkatt": false,
+  "instagramHandle": "@loopspetals",
+  "instagramUrl": "https://www.instagram.com/loopspetals/",
+  "payment": {
+    "method": "paypal"
+  },
+  "paymentText": {
+    "paypal": "Vi skickar en betalningsförfrågan när din beställning är bekräftad.",
+    "paypalDetail": "Den kommer från PayPal till din e-postadress.",
+    "paypalFee": "Betalar du med PayPal drar PayPal en avgift på 3,40 % + 3,25 kr av beloppet. Priset du ser är det du betalar; avgiften tas från oss.",
+    "stripe": "Du betalar med kort i kassan."
+  }
+}

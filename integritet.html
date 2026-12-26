@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integritet | {{businessName}}</title>
+  <meta name="description" content="Vilka personuppgifter formulären samlar in, varför, hur länge de sparas och hur du får dem raderade.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{businessName}}">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Integritet | {{businessName}}">
+  <meta property="og:description" content="Vilka personuppgifter formulären samlar in, varför, hur länge de sparas och hur du får dem raderade.">
+  <meta property="og:url" content="https://loopspetals.netlify.app/integritet.html">
+  <meta property="og:image" content="https://loopspetals.netlify.app/assets/img/hero/delning.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rund lila virkad väska med lock och guldfärgade ringar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html">Sortiment</a></li>
+        <li><a href="bestallning.html">Förfrågan</a></li>
+        <li><a href="om.html">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <article class="section text-page">
+      <h1 class="page-title">Så hanteras dina uppgifter</h1>
+
+      <section>
+        <h2>Vem som ansvarar</h2>
+        <p>{{trader}}, {{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+      </section>
+
+      <section>
+        <h2>Vilka uppgifter som samlas in</h2>
+        <p>När du beställer: namn, e-post, telefon om du fyller i det, leveransadress, vad du beställer och det du själv skriver i beskrivningen.</p>
+        <p>När du ångrar ett köp: namn, e-post, ordernummer, vilken vara det gäller och det du själv skriver i meddelandet.</p>
+      </section>
+
+      <section>
+        <h2>Varför</h2>
+        <p>Uppgifterna behövs för att svara dig, göra och skicka din beställning och ta hand om ångrade köp.</p>
+      </section>
+
+      <section>
+        <h2>Rättslig grund</h2>
+        <p>Uppgifterna om din beställning behövs för att uppfylla avtalet med dig. Uppgifterna i bokföringen sparas för att lagen kräver det, alltså på grund av en rättslig förpliktelse.</p>
+      </section>
+
+      <section>
+        <h2>Hur länge de sparas</h2>
+        <p>Uppgifter om beställningar som ingår i bokföringen sparas i sju år, enligt bokföringslagen. Allt annat sparas bara så länge det behövs för att ta hand om beställningen.</p>
+      </section>
+
+      <section>
+        <h2>Vilka som behandlar uppgifterna</h2>
+        <p>Netlify driver webbplatsen och tar emot formulären. Varje formulär skickas också vidare som e-post, som hanteras av Google (Gmail).</p>
+        <!-- if paypal -->
+        <p>PayPal hanterar betalningen och får därför din e-postadress och beloppet.</p>
+        <!-- end -->
+        <p>De här företagen kan behandla uppgifter utanför EU. Uppgifterna skyddas då av företagens standardavtalsklausuler.</p>
+      </section>
+
+      <section>
+        <h2>Kakor</h2>
+        <p>Webbplatsen använder inga kakor för statistik eller reklam.</p>
+        <p>När du skickar en beställning sparas ordernumret i din webbläsare tills du stänger fliken. Det behövs för att visa numret på sidan som bekräftar beställningen.</p>
+      </section>
+
+      <section>
+        <h2>Få en kopia eller få uppgifterna raderade</h2>
+        <p>Skriv till <a href="mailto:{{email}}">{{email}}</a> om du vill veta vilka uppgifter som finns om dig, få en kopia av dem eller få dem raderade. Uppgifter som lagen kräver att butiken sparar kan inte raderas i förtid.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

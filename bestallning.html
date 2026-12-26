@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Förfrågan | {{businessName}}</title>
+  <meta name="description" content="Fråga om en virkad vara eller beskriv något eget. Du får pris, frakt och leveranstid via e-post.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{businessName}}">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Förfrågan | {{businessName}}">
+  <meta property="og:description" content="Fråga om en virkad vara eller beskriv något eget. Du får pris, frakt och leveranstid via e-post.">
+  <meta property="og:url" content="https://loopspetals.netlify.app/bestallning.html">
+  <meta property="og:image" content="https://loopspetals.netlify.app/assets/img/hero/delning.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rund lila virkad väska med lock och guldfärgade ringar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/shop.js" defer></script>
+  <!-- if orders-open -->
+  <script src="assets/js/order.js" defer></script>
+  <!-- end -->
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html">Sortiment</a></li>
+        <li><a href="bestallning.html" aria-current="page">Förfrågan</a></li>
+        <li><a href="om.html">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <section class="section order-page" aria-labelledby="bestallning-rubrik">
+      <h1 class="page-title" id="bestallning-rubrik">Förfrågan</h1>
+      <!-- if orders-closed -->
+      <p class="page-intro">Butiken öppnar snart. Just nu går det inte att beställa. Har du en fråga kan du skriva till <a href="mailto:{{email}}">{{email}}</a>.</p>
+      <!-- end -->
+      <!-- if orders-open -->
+      <p class="page-intro">Skriv din e-postadress, så får du pris, frakt och leveranstid inom {{replyTime}}. Du betalar ingenting förrän du har sagt ja.</p>
+
+      <p class="order-summary" id="order-sold" hidden>Varan är redan såld. <a href="sortiment.html">Se vad som finns i sortimentet</a>, eller beskriv vad du vill ha virkat.</p>
+
+      <!-- assets/js/order.js fills this in. data-mode: "product" shows when a piece is chosen,
+           "open" when none is, and without JavaScript. -->
+      <div class="order-summary" id="order-summary">
+        <div data-mode="open">
+          <p class="order-summary-line"><span id="lowest-price" hidden>Priser från <span data-slot="lowest-price"></span></span></p>
+          <p>Beställningsvara, {{leadTime}}</p>
+        </div>
+        <div data-mode="product" hidden>
+          <p class="order-summary-name" data-slot="name"></p>
+          <p class="order-summary-line"><span data-slot="price-note"></span> <span data-slot="price"></span></p>
+          <p class="order-summary-line">
+            <span data-when="in-stock" hidden>I lager</span>
+            <span data-when="weeks-unknown" hidden>Beställningsvara, {{leadTime}}</span>
+            <span data-when="several-weeks" hidden>Beställningsvara, cirka <span data-slot="weeks"></span> veckor</span>
+            <span data-when="one-week" hidden>Beställningsvara, cirka 1 vecka</span>
+          </p>
+          <p data-when="colour" hidden>Färg: <span data-slot="colour"></span></p>
+          <p data-when="size" hidden>Storlek: <span data-slot="size"></span></p>
+        </div>
+        <p>{{shipping}}</p>
+      </div>
+
+      <!-- Netlify finds this form in the HTML when the site is deployed. Keep name, data-netlify,
+           netlify-honeypot and the hidden form-name field, and do not build the form in JavaScript.
+           Each error line is shown by assets/js/order.js when its field fails the check. -->
+      <form class="order-form" id="order-form" name="bestallning" method="POST" action="/forfragan-tack" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="bestallning">
+        <input type="hidden" name="ordernummer" value="">
+        <input type="hidden" name="produkt" value="">
+        <input type="hidden" name="farg" value="">
+        <input type="hidden" name="storlek" value="">
+        <p hidden><label>Lämna fältet tomt <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+        <div class="form-group">
+          <div class="form-field">
+            <label for="epost">E-post</label>
+            <p class="field-hint" id="epost-tips">Vi svarar till den här adressen.</p>
+            <input id="epost" name="epost" type="email" inputmode="email" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" aria-describedby="epost-tips" required>
+            <p class="field-error" id="epost-fel" hidden>Skriv en hel e-postadress, till exempel namn@exempel.se.</p>
+          </div>
+          <div class="form-field">
+            <label for="onskemal"><span data-mode="open">Vad vill du ha?</span><span data-mode="product" hidden>Färg, storlek och annat du vill ha</span></label>
+            <p class="field-hint" id="onskemal-tips"><span data-mode="open">Namnet på en vara ur sortimentet, eller beskriv vad du vill ha virkat. Färg, storlek och mått hjälper.</span><span data-mode="product" hidden>Frivilligt. Mått, önskemål, eller en länk till en bild. Du kan också skicka bilden när du svarar på mejlet.</span></p>
+            <textarea id="onskemal" name="onskemal" rows="5" aria-describedby="onskemal-tips" required></textarea>
+            <p class="field-error" id="onskemal-fel" hidden>Skriv vad du vill ha.</p>
+          </div>
+        </div>
+
+        <div>
+          <p class="field-error" id="send-error" role="alert" hidden>Något gick fel och förfrågan skickades inte. Skriv till <a href="mailto:{{email}}">{{email}}</a> i stället.</p>
+          <button class="button" type="submit" data-sending="Skickar …">Skicka förfrågan</button>
+          <p class="send-note">Att skicka en förfrågan kostar ingenting och binder dig inte.</p>
+          <p>Vi använder din e-postadress bara för att svara dig. <a href="integritet.html" target="_blank" aria-label="Så hanteras dina uppgifter (öppnas i ny flik)">Så hanteras dina uppgifter</a></p>
+        </div>
+      </form>
+      <!-- Runs before the page is drawn, so nothing jumps. order.js uses it too. -->
+      <script>
+        function setRequestMode(mode) {
+          for (const element of document.querySelectorAll("[data-mode]")) element.hidden = element.dataset.mode !== mode;
+          document.getElementById("onskemal").required = mode === "open";
+        }
+        setRequestMode(new URLSearchParams(location.search).get("produkt") ? "product" : "open");
+      </script>
+      <!-- end -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

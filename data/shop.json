@@ -1,0 +1,11 @@
+{
+  "shipping_se_1kg": 105,
+  "shipping_se_2kg": 145,
+  "reply_days": 2,
+  "lead_time_default": "1–6 veckor",
+  "text": {
+    "shipping": "Frakt tillkommer: {amount} kr inom Sverige, spårbart till ombud.",
+    "shippingUnknown": "Frakt tillkommer, du får den i svaret.",
+    "shippingHeavy": "Väger paketet mer än 1 kg kostar frakten {amount} kr, upp till 2 kg."
+  }
+}

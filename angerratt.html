@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ångerrätt och ångra köp | {{businessName}}</title>
+  <meta name="description" content="När du har 14 dagars ångerrätt, när den inte gäller, och formuläret där du ångrar ditt köp.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{businessName}}">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Ångerrätt och ångra köp | {{businessName}}">
+  <meta property="og:description" content="När du har 14 dagars ångerrätt, när den inte gäller, och formuläret där du ångrar ditt köp.">
+  <meta property="og:url" content="https://loopspetals.netlify.app/angerratt.html">
+  <meta property="og:image" content="https://loopspetals.netlify.app/assets/img/hero/delning.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rund lila virkad väska med lock och guldfärgade ringar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/order.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html">Sortiment</a></li>
+        <li><a href="bestallning.html">Förfrågan</a></li>
+        <li><a href="om.html">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <article class="section text-page">
+      <h1 class="page-title">Ångerrätt</h1>
+      <p class="page-intro">På varje varas sida står det om 14 dagars ångerrätt gäller. Vill du ångra ett köp? <a href="#angra">Gå till formuläret</a>.</p>
+
+      <section>
+        <h2>När du har 14 dagars ångerrätt</h2>
+        <p>Du har 14 dagar på dig att ångra köpet, räknat från den dag du får varan. Det gäller färdiga varor och varor ur det vanliga sortimentet. Det gäller också när du har valt en av färgerna som varan finns i.</p>
+      </section>
+
+      <section>
+        <h2>När ångerrätten inte gäller</h2>
+        <p>Ångerrätten gäller inte varor som görs efter dina egna önskemål, alltså med en design, en storlek eller en kombination som inte finns i sortimentet.</p>
+      </section>
+
+      <section>
+        <h2>Så går det till</h2>
+        <ol class="next-steps">
+          <li>Meddela butiken inom 14 dagar från den dag du fick varan. Använd <a href="#angra">formuläret</a> eller skriv till <a href="mailto:{{email}}">{{email}}</a>.</li>
+          <li>Skicka tillbaka varan inom 14 dagar från den dag du meddelade butiken. Returadressen står i bekräftelsen du får. Du betalar returfrakten.</li>
+          <li>Du får tillbaka det du har betalat, även vanlig frakt till dig, inom 14 dagar från den dag butiken fick ditt meddelande. Butiken kan vänta med pengarna tills varan har kommit tillbaka, eller tills du har visat att den är skickad.</li>
+        </ol>
+      </section>
+
+      <section class="order-page" id="angra">
+        <h2>Ångra avtalet här</h2>
+        <p>Fyll i formuläret för att ångra ditt köp. Du behöver inte ange någon orsak.</p>
+        <p>Du får en bekräftelse på att meddelandet har kommit fram. Där står vilken vara det gäller och vilket datum meddelandet kom. Den skickas för hand, inom två arbetsdagar.</p>
+
+        <!-- Netlify finds this form in the HTML when the site is deployed. Keep name, data-netlify,
+             netlify-honeypot and the hidden form-name field. Error lines are shown by assets/js/order.js.
+             Do not add a required reason or a login: the withdrawal function may not demand either. -->
+        <form class="order-form" name="anger" method="POST" action="/tack.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="anger">
+          <p hidden><label>Lämna fältet tomt <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="form-group">
+            <div class="form-field">
+              <label for="namn">Namn</label>
+              <input id="namn" name="namn" type="text" autocomplete="name" required>
+              <p class="field-error" id="namn-fel" hidden>Skriv ditt namn.</p>
+            </div>
+            <div class="form-field">
+              <label for="epost">E-post</label>
+              <input id="epost" name="epost" type="email" inputmode="email" autocomplete="email" required>
+              <p class="field-error" id="epost-fel" hidden>Skriv en hel e-postadress, till exempel namn@exempel.se.</p>
+            </div>
+            <div class="form-field">
+              <label for="ordernummer">Ordernummer <span class="field-optional">(om du har det)</span></label>
+              <p class="field-hint" id="ordernummer-tips">Det står i mejlen om din beställning.</p>
+              <input id="ordernummer" name="ordernummer" type="text" autocomplete="off" aria-describedby="ordernummer-tips">
+            </div>
+            <div class="form-field">
+              <label for="vara">Vilken vara vill du ångra?</label>
+              <input id="vara" name="vara" type="text" autocomplete="off" required>
+              <p class="field-error" id="vara-fel" hidden>Skriv vilken vara det gäller.</p>
+            </div>
+            <fieldset class="form-field form-choices">
+              <legend>Hur vill du få bekräftelsen?</legend>
+              <label class="form-check" for="mottagning-epost"><input id="mottagning-epost" name="mottagningssatt" type="radio" value="e-post" checked> <span>Med e-post</span></label>
+              <label class="form-check" for="mottagning-post"><input id="mottagning-post" name="mottagningssatt" type="radio" value="post"> <span>Med vanlig post. Skriv din adress i meddelandet.</span></label>
+            </fieldset>
+            <div class="form-field">
+              <label for="meddelande">Meddelande <span class="field-optional">(frivilligt)</span></label>
+              <textarea id="meddelande" name="meddelande" rows="4"></textarea>
+            </div>
+          </div>
+
+          <button class="button" type="submit" data-sending="Skickar …">Bekräfta att jag ångrar avtalet</button>
+        </form>
+        <p class="form-links"><a href="integritet.html">Så hanteras dina uppgifter</a></p>
+      </section>
+
+      <section>
+        <h2>Andra sätt att ångra</h2>
+        <p>Du kan också skriva till <a href="mailto:{{email}}">{{email}}</a>, eller använda <a href="https://publikationer.konsumentverket.se/mallar-och-blanketter/angerblankett">Konsumentverkets ångerblankett</a> och skicka den till samma e-postadress. Skicka den inte till Konsumentverket.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

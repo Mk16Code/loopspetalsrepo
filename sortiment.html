@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sortiment | {{businessName}}</title>
+  <meta name="description" content="Se alla virkade varor med foton och priser: väskor, mössor, kläder och nyckelringar, gjorda för hand i {{city}}.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{businessName}}">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Sortiment | {{businessName}}">
+  <meta property="og:description" content="Se alla virkade varor med foton och priser: väskor, mössor, kläder och nyckelringar, gjorda för hand i {{city}}.">
+  <meta property="og:url" content="https://loopspetals.netlify.app/sortiment.html">
+  <meta property="og:image" content="https://loopspetals.netlify.app/assets/img/hero/delning.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rund lila virkad väska med lock och guldfärgade ringar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <noscript><style>.filter-list, .catalogue-grid { display: none; }</style></noscript>
+  <script src="assets/js/shop.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html" aria-current="page">Sortiment</a></li>
+        <li><a href="bestallning.html">Förfrågan</a></li>
+        <li><a href="om.html">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <section class="section" aria-labelledby="sortiment-rubrik">
+      <h1 class="page-title" id="sortiment-rubrik">Sortiment</h1>
+      <p class="page-intro">Allt är virkat för hand i {{city}}. Det mesta görs på beställning.</p>
+
+      <!-- data-category must match "category" in data/products.json and CATEGORIES in assets/js/shop.js. -->
+      <ul class="filter-list" role="list" aria-label="Filtrera på kategori">
+        <li><button class="choice-button" type="button" data-category="allt" aria-pressed="true">Allt</button></li>
+        <li><button class="choice-button" type="button" data-category="vaskor" aria-pressed="false">Väskor</button></li>
+        <li><button class="choice-button" type="button" data-category="mjuka-leksaker" aria-pressed="false">Virkade djur och dockor</button></li>
+        <li><button class="choice-button" type="button" data-category="klader" aria-pressed="false">Kläder</button></li>
+        <li><button class="choice-button" type="button" data-category="blommor" aria-pressed="false">Blommor</button></li>
+        <li><button class="choice-button" type="button" data-category="nyckelringar" aria-pressed="false">Nyckelringar</button></li>
+        <li><button class="choice-button" type="button" data-category="hemmet" aria-pressed="false">Till hemmet</button></li>
+        <li><button class="choice-button" type="button" data-category="monster" aria-pressed="false">Mönster</button></li>
+      </ul>
+
+      <!-- Shown only when JavaScript is off. Repeats data/products.json.
+           When it is out of date, tools/check-products.py prints the lines to paste here. -->
+      <noscript>
+        <ul class="fallback-list">
+          <li>Lila axelväska: 950 kr</li>
+          <li>Väska med bambuhandtag: 950 kr</li>
+          <li>Randig väska med rosett: 750 kr</li>
+          <li>Mössa med tofs: 375 kr</li>
+          <li>Nyckelring, solros: 180 kr</li>
+          <li>Svart mössa med röda ögon: 450 kr</li>
+          <li>Hänge med blomma: 150 kr</li>
+          <li>Grov väska med körsbär: 1 100 kr</li>
+          <li>Hänge, röd ros: 150 kr</li>
+          <li>Röd rosett: 120 kr</li>
+          <li>Runda underlägg, 2 st: 120 kr</li>
+          <li>Rund nyckelring i lila: 135 kr</li>
+          <li>Väst med sicksackmönster: 1 450 kr</li>
+        </ul>
+      </noscript>
+
+      <ul class="product-grid catalogue-grid" id="product-grid" role="list"></ul>
+      <p id="empty-message" role="status" hidden>Det finns inget i den här kategorin just nu.</p>
+      <p class="shipping-note">Frakt tillkommer. Vad den kostar står i svaret på din beställning. <a href="frakt-och-leverans.html">Läs om frakt och leverans</a>.</p>
+    </section>
+
+    <template id="card-template">
+      <li class="product-card">
+        <a>
+          <img width="800" height="1000" loading="lazy" alt="">
+          <h2 class="product-name" data-slot="name"></h2>
+        </a>
+        <div class="product-meta">
+          <p class="product-price" data-when="for-sale"><span data-slot="price-note"></span> <span data-slot="price"></span></p>
+          <p class="product-label" data-when="in-stock">I lager</p>
+          <p class="product-label" data-when="made-to-order">Beställningsvara</p>
+          <p class="product-label" data-when="sold">Såld</p>
+        </div>
+      </li>
+    </template>
+
+    <template id="error-template">
+      <li class="load-error">Varorna kunde inte visas. Prova att ladda om sidan.</li>
+    </template>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

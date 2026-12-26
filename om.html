@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Om butiken | {{businessName}}</title>
+  <meta name="description" content="Läs om {{businessName}} i {{city}} och hur varorna virkas för hand, en i taget.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{businessName}}">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Om butiken | {{businessName}}">
+  <meta property="og:description" content="Läs om {{businessName}} i {{city}} och hur varorna virkas för hand, en i taget.">
+  <meta property="og:url" content="https://loopspetals.netlify.app/om.html">
+  <meta property="og:image" content="https://loopspetals.netlify.app/assets/img/hero/delning.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rund lila virkad väska med lock och guldfärgade ringar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html">Sortiment</a></li>
+        <li><a href="bestallning.html">Förfrågan</a></li>
+        <li><a href="om.html" aria-current="page">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <article class="section text-page about-page">
+      <h1 class="page-title">Om butiken</h1>
+
+      <ul class="about-photos" role="list">
+        <li><img src="assets/img/om/fardig-1.webp" width="640" height="512" alt="Virkad väska med runda bambuhandtag"></li>
+      </ul>
+
+      <div>
+        <p>{{businessName}} virkar och formger allt för hand i {{city}}.</p>
+        <p>I sortimentet finns väskor, mössor, kläder och små accessoarer. Hittar du inte det du söker kan du beskriva det i <a href="bestallning.html">beställningen</a>.</p>
+        <p>Allt görs för hand, en vara i taget. Därför blir ingen vara exakt lik en annan.</p>
+      </div>
+
+      <section>
+        <h2>Så går det till</h2>
+        <p>Arbetet börjar när betalningen har kommit in.</p>
+      </section>
+
+      <section>
+        <h2>Följ butiken på Instagram</h2>
+        <p><a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tack för din förfrågan | {{businessName}}</title>
+  <meta name="description" content="Bekräftelse på att din förfrågan har kommit fram.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/img/logo/ikon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/ikon-180.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/shop.js" defer></script>
+  <script src="assets/js/forfragan-tack.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html"><img src="assets/img/logo/logotyp.webp" width="769" height="132" alt="{{businessName}}"></a>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="sortiment.html">Sortiment</a></li>
+        <li><a href="bestallning.html">Förfrågan</a></li>
+        <li><a href="om.html">Om</a></li>
+        <li><a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innehall" tabindex="-1">
+    <section class="section thanks-page order-page" aria-labelledby="tack-rubrik">
+      <h1 class="page-title" id="tack-rubrik">Tack, din förfrågan har kommit fram</h1>
+      <!-- assets/js/forfragan-tack.js shows the request here. It stays empty if the page is opened directly. -->
+      <div id="request-view"></div>
+      <ol class="next-steps">
+        <li>Du får ett svar inom {{replyTime}} med pris, frakt och leveranstid.</li>
+        <li>Vill du beställa svarar du bara på mejlet. Då ber vi om namn och adress.</li>
+        <li>Betalningen sker först när du har sagt ja. Ingenting dras nu.</li>
+      </ol>
+    </section>
+
+    <template id="request-template">
+      <div class="request-view">
+        <p>Ditt ärendenummer: <strong data-slot="number"></strong></p>
+        <p>Det här frågade du om: <strong class="request-text" data-slot="asked"></strong></p>
+        <p>Vi svarar till: <strong class="request-text" data-slot="email"></strong></p>
+        <p>Stämmer inte adressen? Skriv till <a href="mailto:{{email}}">{{email}}</a> och ta med ärendenumret.</p>
+      </div>
+    </template>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">{{businessName}}</p>
+        <!-- if address -->
+        <p>{{address}}</p>
+        <!-- end -->
+        <p>E-post: <a href="mailto:{{email}}">{{email}}</a></p>
+        <p>Instagram: <a class="handle-link" href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="{{instagramHandle}} (öppnas i ny flik)">{{instagramHandle}}</a></p>
+        <!-- if org-number -->
+        <p>Organisationsnummer: {{orgNumber}}</p>
+        <!-- end -->
+        <!-- if f-skatt -->
+        <p>Godkänd för F-skatt</p>
+        <!-- end -->
+      </div>
+      <nav aria-label="Villkor och information">
+        <ul class="footer-links">
+          <li><a href="villkor.html">Villkor</a></li>
+          <li><a href="angerratt.html">Ångerrätt</a></li>
+          <li><a href="angerratt.html#angra">Ångra avtalet här</a></li>
+          <li><a href="integritet.html">Integritet</a></li>
+          <li><a href="frakt-och-leverans.html">Frakt och leverans</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
